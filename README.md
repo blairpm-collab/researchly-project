@@ -5,7 +5,7 @@ An end-to-end NLP project in Python that classifies research abstracts and disco
 **What it does**
 - Classifies abstracts: text preprocessing, a Multinomial Naive Bayes baseline, and four advanced models (Logistic Regression, SVM, Random Forest, MLP) tuned with RandomizedSearchCV
 - Summarises text with TF-IDF and finds topics with NMF and LDA on a corpus of PDF research articles
-- Deploys the best classifier as an interactive Streamlit web app: [ADD LINK HERE]
+- Includes a Streamlit web app that serves the best classifier
 
 **Tools:** Python, scikit-learn, Streamlit, Jupyter
 
