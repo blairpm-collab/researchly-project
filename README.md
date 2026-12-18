@@ -1,7 +1,13 @@
 # Researchly: AI Research Paper Analytics
 
-## Project Overview
-This repository fulfills the SAnalytics "Researchly" requirements for data science research analytics. It includes natural language processing (NLP), machine learning classification, topic analysis, and web deployment using Python.
+An end-to-end NLP project in Python that classifies research abstracts and discovers topics in research articles.
+
+**What it does**
+- Classifies abstracts: text preprocessing, a Multinomial Naive Bayes baseline, and four advanced models (Logistic Regression, SVM, Random Forest, MLP) tuned with RandomizedSearchCV
+- Summarises text with TF-IDF and finds topics with NMF and LDA on a corpus of PDF research articles
+- Deploys the best classifier as an interactive Streamlit web app: [ADD LINK HERE]
+
+**Tools:** Python, scikit-learn, Streamlit, Jupyter
 
 ## Project Structure
 
